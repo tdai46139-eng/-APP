@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-11-30 04:42:45",
-  "update_timestamp": 1796013765,
+  "update_time": "2026-12-01 12:31:50",
+  "update_timestamp": 1796128310,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -20,25 +20,25 @@
     },
     {
       "source": "国务院",
-      "title": "近日，经国务院同意，工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》。",
-      "industry": "制造",
+      "title": "八大重点任务看落实：一场深刻变革背后的绿色动能",
+      "industry": "环保",
       "direction": "up"
     },
     {
       "source": "国务院",
-      "title": "八大重点任务看落实：74.8%，内需贡献率怎么看",
-      "industry": "消费",
+      "title": "近日，经国务院同意，工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》。",
+      "industry": "制造",
       "direction": "up"
     }
   ],
   "trends": [
     {
-      "industry": "消费",
+      "industry": "环保",
       "change_pct": 32.2,
       "trend_score": 59,
       "direction": "up",
       "policy_count": 2,
-      "top_policy": "八大重点任务看落实：74.8%，内需贡献率怎么看",
+      "top_policy": "八大重点任务看落实：一场深刻变革背后的绿色动能",
       "top_source": "国务院"
     },
     {
@@ -69,17 +69,17 @@
       "entry_barrier": "需要一定基础"
     },
     {
+      "industry": "环保",
+      "match_score": 58,
+      "trend_signal": "+32.2%",
+      "policy_driver": "八大重点任务看落实：一场深刻变革背后的绿色动能",
+      "entry_barrier": "需要一定基础"
+    },
+    {
       "industry": "制造",
       "match_score": 54,
       "trend_signal": "+22.6%",
       "policy_driver": "近日，经国务院同意，工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》。",
-      "entry_barrier": "需要一定基础"
-    },
-    {
-      "industry": "消费",
-      "match_score": 53,
-      "trend_signal": "+32.2%",
-      "policy_driver": "八大重点任务看落实：74.8%，内需贡献率怎么看",
       "entry_barrier": "需要一定基础"
     }
   ],
@@ -87,10 +87,10 @@
     {
       "code": "006479",
       "name": "广发纳斯达克100ETF联接人民币(QDII)C",
-      "net_value": 6.9798,
-      "est_value": 6.9798,
-      "est_change_pct": 0.03,
-      "update_time": "2026-11-25",
+      "net_value": 7.1592,
+      "est_value": 7.1592,
+      "est_change_pct": 2.57,
+      "update_time": "2026-11-26",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -100,10 +100,10 @@
     {
       "code": "270042",
       "name": "广发纳斯达克100ETF联接人民币(QDII)A",
-      "net_value": 7.1072,
-      "est_value": 7.1072,
-      "est_change_pct": 0.03,
-      "update_time": "2026-11-25",
+      "net_value": 7.3825,
+      "est_value": 7.3825,
+      "est_change_pct": 1.27,
+      "update_time": "2026-11-29",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -113,10 +113,10 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.5942,
-      "est_value": 1.5942,
-      "est_change_pct": 2.34,
-      "update_time": "2026-11-26",
+      "net_value": 1.5945,
+      "est_value": 1.5945,
+      "est_change_pct": 0.02,
+      "update_time": "2026-11-29",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -126,16 +126,21 @@
   ],
   "health": {
     "flu_alert": true,
-    "flu_level": "中",
-    "flu_message": "当前流感风险等级: 中，进入高发期，注意防护",
+    "flu_level": "高",
+    "flu_message": "当前流感风险等级: 高，进入高发期，注意防护",
     "seasonal_fruits": [
-      "苹果",
       "橘子",
-      "冬枣"
+      "柚子",
+      "橙子"
     ],
-    "month": 11
+    "month": 12
   },
   "policies_raw": [
+    {
+      "source": "国务院",
+      "title": "跨境赌博防治条例",
+      "url": "https://www.gov.cn/zhengce/content/202611/content_7087643.htm"
+    },
     {
       "source": "国务院",
       "title": "中共中央印发《中国共产党地方委员会工作条例》",
@@ -168,8 +173,23 @@
     },
     {
       "source": "国务院",
-      "title": "中共中央关于持之以恒推进全面从严治党若干重大问题的决定",
-      "url": "./202611/content_7084690.htm"
+      "title": "八大重点任务看落实：一场深刻变革背后的绿色动能",
+      "url": "./202611/content_7087544.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "“坚持‘双碳’引领，推动全面绿色转型”，2026年经济工作八大重点任务之一。",
+      "url": "./202611/content_7087544.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "国务院常务会议解读 | 以标准立框架 国常会部署标准体系建设",
+      "url": "./202611/content_7087476.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "国务院常务会议部署标准体系建设，指出要系统优化标准体系，推动行业标准有序转化为国家标准，清理废止不符合全国统一大市场建设要求的地方标准，加强对团体标准的规范引导。",
+      "url": "./202611/content_7087476.htm"
     },
     {
       "source": "国务院",
@@ -190,26 +210,6 @@
       "source": "国务院",
       "title": "2026年11月，商务部等8部门联合印发《服务贸易发展“十五五”规划》。商务部服务贸易和商贸服务业司负责人就《规划》进行了解读。",
       "url": "./202611/content_7087401.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "《新一代通信网建设实施方案》解读",
-      "url": "./202611/content_7087400.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "近日，经国务院同意，工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》。",
-      "url": "./202611/content_7087400.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "八大重点任务看落实：新动能是一步一步闯出来的",
-      "url": "./202611/content_7087264.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "一年来，围绕“坚持创新驱动，加紧培育壮大新动能”重点任务，各项部署落地见效，新产业蓬勃壮大、新需求拔节生长、新旧动能转换扎实推进，高质量发展动能澎湃。",
-      "url": "./202611/content_7087264.htm"
     }
   ]
 }
