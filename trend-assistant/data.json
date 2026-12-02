@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-01 12:31:50",
-  "update_timestamp": 1796128310,
+  "update_time": "2026-12-02 18:44:31",
+  "update_timestamp": 1796237071,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -28,6 +28,12 @@
       "source": "国务院",
       "title": "近日，经国务院同意，工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》。",
       "industry": "制造",
+      "direction": "up"
+    },
+    {
+      "source": "国务院",
+      "title": "图表：拟服务超2万家 人工智能赋能中小企业全国行启动",
+      "industry": "AI",
       "direction": "up"
     }
   ],
@@ -58,9 +64,25 @@
       "policy_count": 1,
       "top_policy": "近日，经国务院同意，工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》。",
       "top_source": "国务院"
+    },
+    {
+      "industry": "AI",
+      "change_pct": 22.6,
+      "trend_score": 47,
+      "direction": "stable",
+      "policy_count": 1,
+      "top_policy": "图表：拟服务超2万家 人工智能赋能中小企业全国行启动",
+      "top_source": "国务院"
     }
   ],
   "employment": [
+    {
+      "industry": "AI",
+      "match_score": 94,
+      "trend_signal": "+22.6%",
+      "policy_driver": "图表：拟服务超2万家 人工智能赋能中小企业全国行启动",
+      "entry_barrier": "零基础可入门"
+    },
     {
       "industry": "医疗",
       "match_score": 69,
@@ -87,10 +109,10 @@
     {
       "code": "006479",
       "name": "广发纳斯达克100ETF联接人民币(QDII)C",
-      "net_value": 7.1592,
-      "est_value": 7.1592,
-      "est_change_pct": 2.57,
-      "update_time": "2026-11-26",
+      "net_value": 7.3733,
+      "est_value": 7.3733,
+      "est_change_pct": 1.7,
+      "update_time": "2026-11-30",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -100,10 +122,10 @@
     {
       "code": "270042",
       "name": "广发纳斯达克100ETF联接人民币(QDII)A",
-      "net_value": 7.3825,
-      "est_value": 7.3825,
-      "est_change_pct": 1.27,
-      "update_time": "2026-11-29",
+      "net_value": 7.5082,
+      "est_value": 7.5082,
+      "est_change_pct": 1.7,
+      "update_time": "2026-11-30",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -113,10 +135,10 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.5945,
-      "est_value": 1.5945,
-      "est_change_pct": 0.02,
-      "update_time": "2026-11-29",
+      "net_value": 1.5718,
+      "est_value": 1.5718,
+      "est_change_pct": -1.0,
+      "update_time": "2026-12-01",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -136,6 +158,11 @@
     "month": 12
   },
   "policies_raw": [
+    {
+      "source": "国务院",
+      "title": "中共中央办公厅 国务院办公厅关于深入推进基础教育高质量发展的意见",
+      "url": "./202612/content_7087837.htm"
+    },
     {
       "source": "国务院",
       "title": "跨境赌博防治条例",
@@ -165,11 +192,6 @@
       "source": "国务院",
       "title": "国务院办公厅关于2027年部分节假日安排的通知",
       "url": "https://www.gov.cn/zhengce/content/202611/content_7085101.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "国务院关于修改和废止部分行政法规的决定",
-      "url": "https://www.gov.cn/zhengce/content/202611/content_7085098.htm"
     },
     {
       "source": "国务院",
