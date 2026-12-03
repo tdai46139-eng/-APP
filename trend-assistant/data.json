@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-02 18:44:31",
-  "update_timestamp": 1796237071,
+  "update_time": "2026-12-03 22:28:14",
+  "update_timestamp": 1796336894,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -28,12 +28,6 @@
       "source": "国务院",
       "title": "近日，经国务院同意，工业和信息化部联合国家网信办、国家发展改革委印发《新一代通信网建设实施方案》。",
       "industry": "制造",
-      "direction": "up"
-    },
-    {
-      "source": "国务院",
-      "title": "图表：拟服务超2万家 人工智能赋能中小企业全国行启动",
-      "industry": "AI",
       "direction": "up"
     }
   ],
@@ -109,10 +103,10 @@
     {
       "code": "006479",
       "name": "广发纳斯达克100ETF联接人民币(QDII)C",
-      "net_value": 7.3733,
-      "est_value": 7.3733,
-      "est_change_pct": 1.7,
-      "update_time": "2026-11-30",
+      "net_value": 7.3344,
+      "est_value": 7.3344,
+      "est_change_pct": -0.53,
+      "update_time": "2026-12-01",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -122,10 +116,10 @@
     {
       "code": "270042",
       "name": "广发纳斯达克100ETF联接人民币(QDII)A",
-      "net_value": 7.5082,
-      "est_value": 7.5082,
-      "est_change_pct": 1.7,
-      "update_time": "2026-11-30",
+      "net_value": 7.4686,
+      "est_value": 7.4686,
+      "est_change_pct": -0.53,
+      "update_time": "2026-12-01",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -135,10 +129,10 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.5718,
-      "est_value": 1.5718,
-      "est_change_pct": -1.0,
-      "update_time": "2026-12-01",
+      "net_value": 1.6051,
+      "est_value": 1.6051,
+      "est_change_pct": 2.12,
+      "update_time": "2026-12-02",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -195,6 +189,16 @@
     },
     {
       "source": "国务院",
+      "title": "《铁路标准化发展“十五五”规划》解读",
+      "url": "./202612/content_7087716.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "《规划》部署了5方面重点任务，配套设置8个专栏、安排33项重点工作，系统推进《规划》任务实施。",
+      "url": "./202612/content_7087716.htm"
+    },
+    {
+      "source": "国务院",
       "title": "八大重点任务看落实：一场深刻变革背后的绿色动能",
       "url": "./202611/content_7087544.htm"
     },
@@ -222,16 +226,6 @@
       "source": "国务院",
       "title": "11月27日举行的国务院常务会议研究持续深化资本市场投融资综合改革工作，释放五大鲜明信号。",
       "url": "./202611/content_7087453.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "商务部服贸司负责人解读《服务贸易发展“十五五”规划》",
-      "url": "./202611/content_7087401.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "2026年11月，商务部等8部门联合印发《服务贸易发展“十五五”规划》。商务部服务贸易和商贸服务业司负责人就《规划》进行了解读。",
-      "url": "./202611/content_7087401.htm"
     }
   ]
 }
