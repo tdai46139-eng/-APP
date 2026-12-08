@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-07 04:49:29",
-  "update_timestamp": 1796618969,
+  "update_time": "2026-12-08 08:46:23",
+  "update_timestamp": 1796719583,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -81,36 +81,36 @@
     {
       "code": "006479",
       "name": "广发纳斯达克100ETF联接人民币(QDII)C",
-      "net_value": 7.3976,
-      "est_value": 7.3976,
-      "est_change_pct": 0.86,
-      "update_time": "2026-12-02",
+      "net_value": 7.206,
+      "est_value": 7.206,
+      "est_change_pct": -2.59,
+      "update_time": "2026-12-03",
       "source": "pingzhongdata",
-      "prediction": "震荡",
-      "recommendation": "持有观望",
+      "prediction": "看跌",
+      "recommendation": "考虑减仓",
       "policy_tag": "无政策影响",
       "policy_score": 0
     },
     {
       "code": "270042",
       "name": "广发纳斯达克100ETF联接人民币(QDII)A",
-      "net_value": 7.533,
-      "est_value": 7.533,
-      "est_change_pct": 0.86,
-      "update_time": "2026-12-02",
+      "net_value": 7.3379,
+      "est_value": 7.3379,
+      "est_change_pct": -2.59,
+      "update_time": "2026-12-03",
       "source": "pingzhongdata",
-      "prediction": "震荡",
-      "recommendation": "持有观望",
+      "prediction": "看跌",
+      "recommendation": "考虑减仓",
       "policy_tag": "无政策影响",
       "policy_score": 0
     },
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.5908,
-      "est_value": 1.5908,
-      "est_change_pct": -0.89,
-      "update_time": "2026-12-03",
+      "net_value": 1.6421,
+      "est_value": 1.6421,
+      "est_change_pct": 3.22,
+      "update_time": "2026-12-06",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -167,6 +167,26 @@
     },
     {
       "source": "国务院",
+      "title": "17项重点任务 推进基础教育高质量发展有新部署",
+      "url": "./202612/content_7088000.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "中办、国办近日印发《关于深入推进基础教育高质量发展的意见》，对深入推进基础教育高质量发展作出全面系统部署。教育部于12月4日召开新闻发布会，对意见进行分析和解读。",
+      "url": "./202612/content_7088000.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "两部门就《涉企收费违法行为处理办法》答记者问",
+      "url": "./202612/content_7087996.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "近日，市场监管总局、财政部联合印发《涉企收费违法行为处理办法》（国家市场监督管理总局、中华人民共和国财政部令第131号）。",
+      "url": "./202612/content_7087996.htm"
+    },
+    {
+      "source": "国务院",
       "title": "财政部有关负责人就“1+10”对话会答记者问",
       "url": "./202612/content_7087930.htm"
     },
@@ -184,26 +204,6 @@
       "source": "国务院",
       "title": "《规划》部署了5方面重点任务，配套设置8个专栏、安排33项重点工作，系统推进《规划》任务实施。",
       "url": "./202612/content_7087716.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "八大重点任务看落实：一场深刻变革背后的绿色动能",
-      "url": "./202611/content_7087544.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "“坚持‘双碳’引领，推动全面绿色转型”，2026年经济工作八大重点任务之一。",
-      "url": "./202611/content_7087544.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "国务院常务会议解读 | 以标准立框架 国常会部署标准体系建设",
-      "url": "./202611/content_7087476.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "国务院常务会议部署标准体系建设，指出要系统优化标准体系，推动行业标准有序转化为国家标准，清理废止不符合全国统一大市场建设要求的地方标准，加强对团体标准的规范引导。",
-      "url": "./202611/content_7087476.htm"
     }
   ]
 }
