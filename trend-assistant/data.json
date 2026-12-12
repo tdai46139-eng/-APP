@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-11 12:28:01",
-  "update_timestamp": 1796992081,
+  "update_time": "2026-12-12 12:37:30",
+  "update_timestamp": 1797079050,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -65,13 +65,13 @@
     {
       "code": "006479",
       "name": "广发纳斯达克100ETF联接人民币(QDII)C",
-      "net_value": 7.1971,
-      "est_value": 7.1971,
-      "est_change_pct": 0.63,
-      "update_time": "2026-12-08",
+      "net_value": 6.9606,
+      "est_value": 6.9606,
+      "est_change_pct": -3.29,
+      "update_time": "2026-12-09",
       "source": "pingzhongdata",
-      "prediction": "震荡",
-      "recommendation": "持有观望",
+      "prediction": "看跌",
+      "recommendation": "考虑减仓",
       "policy_tag": "无政策影响",
       "policy_score": 0
     },
@@ -91,13 +91,13 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.6499,
-      "est_value": 1.6499,
-      "est_change_pct": 0.65,
-      "update_time": "2026-12-09",
+      "net_value": 1.6017,
+      "est_value": 1.6017,
+      "est_change_pct": -2.92,
+      "update_time": "2026-12-10",
       "source": "pingzhongdata",
-      "prediction": "震荡",
-      "recommendation": "持有观望",
+      "prediction": "看跌",
+      "recommendation": "考虑减仓",
       "policy_tag": "无政策影响",
       "policy_score": 0
     }
