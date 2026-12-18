@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-17 03:39:40",
-  "update_timestamp": 1797478780,
+  "update_time": "2026-12-18 02:53:23",
+  "update_timestamp": 1797562403,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -23,6 +23,12 @@
       "title": "日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。",
       "industry": "就业",
       "direction": "up"
+    },
+    {
+      "source": "国务院",
+      "title": "图表：全国铁路今年发送旅游旅客14.4亿人次",
+      "industry": "旅游",
+      "direction": "up"
     }
   ],
   "trends": [
@@ -43,6 +49,15 @@
       "policy_count": 1,
       "top_policy": "中医药传统知识保护条例",
       "top_source": "国务院"
+    },
+    {
+      "industry": "旅游",
+      "change_pct": 22.6,
+      "trend_score": 47,
+      "direction": "stable",
+      "policy_count": 1,
+      "top_policy": "图表：全国铁路今年发送旅游旅客14.4亿人次",
+      "top_source": "国务院"
     }
   ],
   "employment": [
@@ -59,16 +74,23 @@
       "trend_signal": "+22.6%",
       "policy_driver": "中医药传统知识保护条例",
       "entry_barrier": "需要一定基础"
+    },
+    {
+      "industry": "旅游",
+      "match_score": 39,
+      "trend_signal": "+22.6%",
+      "policy_driver": "图表：全国铁路今年发送旅游旅客14.4亿人次",
+      "entry_barrier": "需要一定基础"
     }
   ],
   "funds": [
     {
       "code": "006479",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
-      "net_value": 6.8937,
-      "est_value": 6.8937,
-      "est_change_pct": -0.85,
-      "update_time": "2026-12-14",
+      "name": "广发纳指100ETF联接人民币(QDII)C",
+      "net_value": 7.032,
+      "est_value": 7.032,
+      "est_change_pct": 2.01,
+      "update_time": "2026-12-15",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -77,11 +99,11 @@
     },
     {
       "code": "270042",
-      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
-      "net_value": 7.0204,
-      "est_value": 7.0204,
-      "est_change_pct": -0.85,
-      "update_time": "2026-12-14",
+      "name": "广发纳指100ETF联接人民币(QDII)A",
+      "net_value": 7.1613,
+      "est_value": 7.1613,
+      "est_change_pct": 2.01,
+      "update_time": "2026-12-15",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -91,10 +113,10 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.6161,
-      "est_value": 1.6161,
-      "est_change_pct": -0.39,
-      "update_time": "2026-12-15",
+      "net_value": 1.6174,
+      "est_value": 1.6174,
+      "est_change_pct": 0.08,
+      "update_time": "2026-12-16",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
