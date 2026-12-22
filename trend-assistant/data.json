@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-21 02:50:24",
-  "update_timestamp": 1797821424,
+  "update_time": "2026-12-22 04:32:29",
+  "update_timestamp": 1797913949,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -16,6 +16,12 @@
       "source": "国务院",
       "title": "中医药传统知识保护条例",
       "industry": "医疗",
+      "direction": "up"
+    },
+    {
+      "source": "国务院",
+      "title": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
+      "industry": "环保",
       "direction": "up"
     },
     {
@@ -45,6 +51,15 @@
       "top_source": "国务院"
     },
     {
+      "industry": "环保",
+      "change_pct": 22.6,
+      "trend_score": 47,
+      "direction": "stable",
+      "policy_count": 1,
+      "top_policy": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
+      "top_source": "国务院"
+    },
+    {
       "industry": "旅游",
       "change_pct": 22.6,
       "trend_score": 47,
@@ -70,6 +85,13 @@
       "entry_barrier": "需要一定基础"
     },
     {
+      "industry": "环保",
+      "match_score": 54,
+      "trend_signal": "+22.6%",
+      "policy_driver": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
+      "entry_barrier": "需要一定基础"
+    },
+    {
       "industry": "旅游",
       "match_score": 39,
       "trend_signal": "+22.6%",
@@ -81,10 +103,10 @@
     {
       "code": "006479",
       "name": "广发纳指100ETF联接人民币(QDII)C",
-      "net_value": 7.3431,
-      "est_value": 7.3431,
-      "est_change_pct": 4.42,
-      "update_time": "2026-12-16",
+      "net_value": 7.4537,
+      "est_value": 7.4537,
+      "est_change_pct": 1.51,
+      "update_time": "2026-12-17",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -94,10 +116,10 @@
     {
       "code": "270042",
       "name": "广发纳指100ETF联接人民币(QDII)A",
-      "net_value": 7.4782,
-      "est_value": 7.4782,
-      "est_change_pct": 4.43,
-      "update_time": "2026-12-16",
+      "net_value": 7.5908,
+      "est_value": 7.5908,
+      "est_change_pct": 1.51,
+      "update_time": "2026-12-17",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -107,10 +129,10 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.6113,
-      "est_value": 1.6113,
-      "est_change_pct": -0.38,
-      "update_time": "2026-12-17",
+      "net_value": 1.6043,
+      "est_value": 1.6043,
+      "est_change_pct": -0.43,
+      "update_time": "2026-12-20",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -167,6 +189,26 @@
     },
     {
       "source": "国务院",
+      "title": "推动经济持续向新向优向好发展——韩文秀解读中央经济工作会议精神",
+      "url": "./202612/content_7089432.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "刚刚闭幕的中央经济工作会议总结2026年经济工作，分析当前经济形势，部署2027年经济工作，为做好明年和今后一个时期经济工作指明方向、提供遵循。",
+      "url": "./202612/content_7089432.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "2027年“三农”工作怎么干 中央农村工作会议划出重点",
+      "url": "./202612/content_7089365.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
+      "url": "./202612/content_7089365.htm"
+    },
+    {
+      "source": "国务院",
       "title": "新华时评：宏观政策有为，治理效能向优",
       "url": "./202612/content_7089097.htm"
     },
@@ -184,26 +226,6 @@
       "source": "国务院",
       "title": "11月我国主要经济指标运行情况如何？当前经济运行呈现哪些特点？如何研判全年经济走势？在国新办15日举行的新闻发布会上，国家统计局新闻发言人就相关情况进行了介绍。",
       "url": "./202612/content_7089011.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "新华时评：以改革之力助推转型发展",
-      "url": "./202612/content_7088813.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "日前召开的中央经济工作会议部署明年经济工作，围绕推动经济转型发展提出一系列重要任务，释放出向改革要动力的清晰信号。",
-      "url": "./202612/content_7088813.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "聚焦中央经济工作会议 | 宏观政策取向中首次单独强调“就业优先”",
-      "url": "./202612/content_7088533.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "日前举行的2026年中央经济工作会议提出“要强化就业优先政策”。这是中央经济工作会议首次在财政政策、货币政策后单独强调就业优先政策。",
-      "url": "./202612/content_7088533.htm"
     }
   ]
 }
