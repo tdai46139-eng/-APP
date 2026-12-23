@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-22 04:32:29",
-  "update_timestamp": 1797913949,
+  "update_time": "2026-12-23 03:46:39",
+  "update_timestamp": 1797997599,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -58,15 +58,6 @@
       "policy_count": 1,
       "top_policy": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
       "top_source": "国务院"
-    },
-    {
-      "industry": "旅游",
-      "change_pct": 22.6,
-      "trend_score": 47,
-      "direction": "stable",
-      "policy_count": 1,
-      "top_policy": "图表：全国铁路今年发送旅游旅客14.4亿人次",
-      "top_source": "国务院"
     }
   ],
   "employment": [
@@ -90,23 +81,16 @@
       "trend_signal": "+22.6%",
       "policy_driver": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
       "entry_barrier": "需要一定基础"
-    },
-    {
-      "industry": "旅游",
-      "match_score": 39,
-      "trend_signal": "+22.6%",
-      "policy_driver": "图表：全国铁路今年发送旅游旅客14.4亿人次",
-      "entry_barrier": "需要一定基础"
     }
   ],
   "funds": [
     {
       "code": "006479",
       "name": "广发纳指100ETF联接人民币(QDII)C",
-      "net_value": 7.4537,
-      "est_value": 7.4537,
-      "est_change_pct": 1.51,
-      "update_time": "2026-12-17",
+      "net_value": 7.4743,
+      "est_value": 7.4743,
+      "est_change_pct": 0.28,
+      "update_time": "2026-12-20",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -116,10 +100,10 @@
     {
       "code": "270042",
       "name": "广发纳指100ETF联接人民币(QDII)A",
-      "net_value": 7.5908,
-      "est_value": 7.5908,
-      "est_change_pct": 1.51,
-      "update_time": "2026-12-17",
+      "net_value": 7.6119,
+      "est_value": 7.6119,
+      "est_change_pct": 0.28,
+      "update_time": "2026-12-20",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -129,13 +113,13 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.6043,
-      "est_value": 1.6043,
-      "est_change_pct": -0.43,
-      "update_time": "2026-12-20",
+      "net_value": 1.5796,
+      "est_value": 1.5796,
+      "est_change_pct": -1.54,
+      "update_time": "2026-12-21",
       "source": "pingzhongdata",
-      "prediction": "震荡",
-      "recommendation": "持有观望",
+      "prediction": "看跌",
+      "recommendation": "考虑减仓",
       "policy_tag": "无政策影响",
       "policy_score": 0
     }
