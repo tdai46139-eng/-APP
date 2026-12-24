@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-23 03:46:39",
-  "update_timestamp": 1797997599,
+  "update_time": "2026-12-24 03:50:40",
+  "update_timestamp": 1798084240,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -33,15 +33,6 @@
   ],
   "trends": [
     {
-      "industry": "就业",
-      "change_pct": 41.8,
-      "trend_score": 71,
-      "direction": "up",
-      "policy_count": 3,
-      "top_policy": "日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。",
-      "top_source": "国务院"
-    },
-    {
       "industry": "医疗",
       "change_pct": 22.6,
       "trend_score": 47,
@@ -58,13 +49,22 @@
       "policy_count": 1,
       "top_policy": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
       "top_source": "国务院"
+    },
+    {
+      "industry": "就业",
+      "change_pct": 22.6,
+      "trend_score": 47,
+      "direction": "stable",
+      "policy_count": 1,
+      "top_policy": "日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。",
+      "top_source": "国务院"
     }
   ],
   "employment": [
     {
       "industry": "就业",
-      "match_score": 86,
-      "trend_signal": "+41.8%",
+      "match_score": 79,
+      "trend_signal": "+22.6%",
       "policy_driver": "日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。",
       "entry_barrier": "零基础可入门"
     },
@@ -87,39 +87,39 @@
     {
       "code": "006479",
       "name": "广发纳指100ETF联接人民币(QDII)C",
-      "net_value": 7.4743,
-      "est_value": 7.4743,
-      "est_change_pct": 0.28,
-      "update_time": "2026-12-20",
+      "net_value": 7.3725,
+      "est_value": 7.3725,
+      "est_change_pct": -1.36,
+      "update_time": "2026-12-21",
       "source": "pingzhongdata",
-      "prediction": "震荡",
-      "recommendation": "持有观望",
+      "prediction": "看跌",
+      "recommendation": "考虑减仓",
       "policy_tag": "无政策影响",
       "policy_score": 0
     },
     {
       "code": "270042",
       "name": "广发纳指100ETF联接人民币(QDII)A",
-      "net_value": 7.6119,
-      "est_value": 7.6119,
-      "est_change_pct": 0.28,
-      "update_time": "2026-12-20",
+      "net_value": 7.5082,
+      "est_value": 7.5082,
+      "est_change_pct": -1.36,
+      "update_time": "2026-12-21",
       "source": "pingzhongdata",
-      "prediction": "震荡",
-      "recommendation": "持有观望",
+      "prediction": "看跌",
+      "recommendation": "考虑减仓",
       "policy_tag": "无政策影响",
       "policy_score": 0
     },
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.5796,
-      "est_value": 1.5796,
-      "est_change_pct": -1.54,
-      "update_time": "2026-12-21",
+      "net_value": 1.5798,
+      "est_value": 1.5798,
+      "est_change_pct": 0.01,
+      "update_time": "2026-12-22",
       "source": "pingzhongdata",
-      "prediction": "看跌",
-      "recommendation": "考虑减仓",
+      "prediction": "震荡",
+      "recommendation": "持有观望",
       "policy_tag": "无政策影响",
       "policy_score": 0
     }
@@ -136,6 +136,11 @@
     "month": 12
   },
   "policies_raw": [
+    {
+      "source": "国务院",
+      "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm"
+    },
     {
       "source": "国务院",
       "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
@@ -168,8 +173,13 @@
     },
     {
       "source": "国务院",
-      "title": "中共中央发出通知 部署党的二十一大代表选举工作",
-      "url": "./202611/content_7085529.htm"
+      "title": "应急管理部详解《生产安全事故隐患排查治理条例》",
+      "url": "./202612/content_7089581.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "近期，《生产安全事故隐患排查治理条例》公布，将于2027年1月1日起施行。制定条例有何主要考虑，具体包括哪些内容？应急管理部23日举行发布会，对此进行解读。",
+      "url": "./202612/content_7089581.htm"
     },
     {
       "source": "国务院",
@@ -200,16 +210,6 @@
       "source": "国务院",
       "title": "日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。",
       "url": "./202612/content_7089097.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "11月经济数据出炉，如何看待当前经济运行态势",
-      "url": "./202612/content_7089011.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "11月我国主要经济指标运行情况如何？当前经济运行呈现哪些特点？如何研判全年经济走势？在国新办15日举行的新闻发布会上，国家统计局新闻发言人就相关情况进行了介绍。",
-      "url": "./202612/content_7089011.htm"
     }
   ]
 }
