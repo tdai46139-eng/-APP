@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-24 03:50:40",
-  "update_timestamp": 1798084240,
+  "update_time": "2026-12-25 03:34:54",
+  "update_timestamp": 1798169694,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -12,12 +12,6 @@
     ]
   },
   "policy_wind": [
-    {
-      "source": "国务院",
-      "title": "中医药传统知识保护条例",
-      "industry": "医疗",
-      "direction": "up"
-    },
     {
       "source": "国务院",
       "title": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
@@ -32,15 +26,6 @@
     }
   ],
   "trends": [
-    {
-      "industry": "医疗",
-      "change_pct": 22.6,
-      "trend_score": 47,
-      "direction": "stable",
-      "policy_count": 1,
-      "top_policy": "中医药传统知识保护条例",
-      "top_source": "国务院"
-    },
     {
       "industry": "环保",
       "change_pct": 22.6,
@@ -69,13 +54,6 @@
       "entry_barrier": "零基础可入门"
     },
     {
-      "industry": "医疗",
-      "match_score": 69,
-      "trend_signal": "+22.6%",
-      "policy_driver": "中医药传统知识保护条例",
-      "entry_barrier": "需要一定基础"
-    },
-    {
       "industry": "环保",
       "match_score": 54,
       "trend_signal": "+22.6%",
@@ -87,36 +65,36 @@
     {
       "code": "006479",
       "name": "广发纳指100ETF联接人民币(QDII)C",
-      "net_value": 7.3725,
-      "est_value": 7.3725,
-      "est_change_pct": -1.36,
-      "update_time": "2026-12-21",
+      "net_value": 7.4644,
+      "est_value": 7.4644,
+      "est_change_pct": 1.25,
+      "update_time": "2026-12-22",
       "source": "pingzhongdata",
-      "prediction": "看跌",
-      "recommendation": "考虑减仓",
+      "prediction": "震荡",
+      "recommendation": "持有观望",
       "policy_tag": "无政策影响",
       "policy_score": 0
     },
     {
       "code": "270042",
       "name": "广发纳指100ETF联接人民币(QDII)A",
-      "net_value": 7.5082,
-      "est_value": 7.5082,
-      "est_change_pct": -1.36,
-      "update_time": "2026-12-21",
+      "net_value": 7.6019,
+      "est_value": 7.6019,
+      "est_change_pct": 1.25,
+      "update_time": "2026-12-22",
       "source": "pingzhongdata",
-      "prediction": "看跌",
-      "recommendation": "考虑减仓",
+      "prediction": "震荡",
+      "recommendation": "持有观望",
       "policy_tag": "无政策影响",
       "policy_score": 0
     },
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.5798,
-      "est_value": 1.5798,
-      "est_change_pct": 0.01,
-      "update_time": "2026-12-22",
+      "net_value": 1.599,
+      "est_value": 1.599,
+      "est_change_pct": 1.22,
+      "update_time": "2026-12-23",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -136,6 +114,11 @@
     "month": 12
   },
   "policies_raw": [
+    {
+      "source": "国务院",
+      "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+      "url": "./202612/content_7089648.htm"
+    },
     {
       "source": "国务院",
       "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
@@ -165,11 +148,6 @@
       "source": "国务院",
       "title": "中共中央印发《中国共产党地方委员会工作条例》",
       "url": "./202611/content_7086080.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "中医药传统知识保护条例",
-      "url": "https://www.gov.cn/zhengce/content/202611/content_7085591.htm"
     },
     {
       "source": "国务院",
