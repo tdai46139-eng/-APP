@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-27 02:59:54",
-  "update_timestamp": 1798340394,
+  "update_time": "2026-12-28 03:34:37",
+  "update_timestamp": 1798428877,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -23,6 +23,12 @@
       "title": "日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。",
       "industry": "就业",
       "direction": "up"
+    },
+    {
+      "source": "国务院",
+      "title": "图表：2026年前11个月全国规模以上工业企业利润增长14.8%",
+      "industry": "制造",
+      "direction": "up"
     }
   ],
   "trends": [
@@ -43,6 +49,15 @@
       "policy_count": 1,
       "top_policy": "日前召开的中央经济工作会议部署明年经济工作，明确“实施积极有为的宏观政策”，并对财政、货币、就业等政策作出系统部署。",
       "top_source": "国务院"
+    },
+    {
+      "industry": "制造",
+      "change_pct": 22.6,
+      "trend_score": 47,
+      "direction": "stable",
+      "policy_count": 1,
+      "top_policy": "图表：2026年前11个月全国规模以上工业企业利润增长14.8%",
+      "top_source": "国务院"
     }
   ],
   "employment": [
@@ -58,6 +73,13 @@
       "match_score": 54,
       "trend_signal": "+22.6%",
       "policy_driver": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
+      "entry_barrier": "需要一定基础"
+    },
+    {
+      "industry": "制造",
+      "match_score": 54,
+      "trend_signal": "+22.6%",
+      "policy_driver": "图表：2026年前11个月全国规模以上工业企业利润增长14.8%",
       "entry_barrier": "需要一定基础"
     }
   ],
