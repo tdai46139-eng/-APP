@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-29 05:03:35",
-  "update_timestamp": 1798520615,
+  "update_time": "2026-12-30 03:53:01",
+  "update_timestamp": 1798602781,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -11,24 +11,8 @@
       "统计学"
     ]
   },
-  "policy_wind": [
-    {
-      "source": "国务院",
-      "title": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
-      "industry": "环保",
-      "direction": "up"
-    }
-  ],
+  "policy_wind": [],
   "trends": [
-    {
-      "industry": "环保",
-      "change_pct": 22.6,
-      "trend_score": 47,
-      "direction": "stable",
-      "policy_count": 1,
-      "top_policy": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
-      "top_source": "国务院"
-    },
     {
       "industry": "数字经济",
       "change_pct": 22.6,
@@ -57,13 +41,6 @@
       "entry_barrier": "零基础可入门"
     },
     {
-      "industry": "环保",
-      "match_score": 54,
-      "trend_signal": "+22.6%",
-      "policy_driver": "当前，百年变局加速演进，国际环境复杂多变，不确定难预料因素明显增多，做好2027年“三农”工作、稳住“三农”压舱石的重要性更加凸显。新华社记者第一时间采访专家和有关人士，解读会议精神。",
-      "entry_barrier": "需要一定基础"
-    },
-    {
       "industry": "制造",
       "match_score": 54,
       "trend_signal": "+22.6%",
@@ -75,10 +52,10 @@
     {
       "code": "006479",
       "name": "广发纳指100ETF联接人民币(QDII)C",
-      "net_value": 7.4926,
-      "est_value": 7.4926,
-      "est_change_pct": -0.06,
-      "update_time": "2026-12-24",
+      "net_value": 7.472,
+      "est_value": 7.472,
+      "est_change_pct": -0.27,
+      "update_time": "2026-12-27",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -88,10 +65,10 @@
     {
       "code": "270042",
       "name": "广发纳指100ETF联接人民币(QDII)A",
-      "net_value": 7.6307,
-      "est_value": 7.6307,
-      "est_change_pct": -0.06,
-      "update_time": "2026-12-24",
+      "net_value": 7.6098,
+      "est_value": 7.6098,
+      "est_change_pct": -0.27,
+      "update_time": "2026-12-27",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -101,10 +78,10 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.5785,
-      "est_value": 1.5785,
-      "est_change_pct": -0.5,
-      "update_time": "2026-12-27",
+      "net_value": 1.5802,
+      "est_value": 1.5802,
+      "est_change_pct": 0.11,
+      "update_time": "2026-12-28",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -166,6 +143,26 @@
     },
     {
       "source": "国务院",
+      "title": "国家发展改革委有关负责人就2027年“两新”政策答记者问",
+      "url": "./202612/content_7089970.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "近日，经国务院同意，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》。",
+      "url": "./202612/content_7089970.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问",
+      "url": "./202612/content_7089964.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "近年来国务院国资委和中央企业在稳市方面开展了哪些工作？下一步将如何指导中央企业开展常态化稳市工作？国务院国资委有关负责同志29日接受新华社记者采访。",
+      "url": "./202612/content_7089964.htm"
+    },
+    {
+      "source": "国务院",
       "title": "“土十条”实施十年，净土保卫战成效怎样、如何加力",
       "url": "./202612/content_7089887.htm"
     },
@@ -178,26 +175,6 @@
       "source": "国务院",
       "title": "中国科协有关负责人就《全民科学素质行动规划纲要实施方案》答记者问",
       "url": "./202612/content_7089843.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "“十五五”时期我国提升全民科学素质的目标是什么？实施方案部署了哪些重点任务？中国科协作为全民科学素质行动牵头单位，有关负责人28日回答了记者提问。",
-      "url": "./202612/content_7089843.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "财政政策如何更加积极有效——解读2027年财政工作新看点",
-      "url": "./202612/content_7089712.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "日前召开的中央经济工作会议提出，要实施更加积极有效的财政政策。明年国家“钱袋子”怎么花？财政政策如何更加积极有效？12月24日至25日于北京举行的全国财政工作会议作出部署。",
-      "url": "./202612/content_7089712.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "应急管理部详解《生产安全事故隐患排查治理条例》",
-      "url": "./202612/content_7089581.htm"
     }
   ]
 }
