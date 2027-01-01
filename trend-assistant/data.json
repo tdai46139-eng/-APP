@@ -1,6 +1,6 @@
 {
-  "update_time": "2026-12-31 03:59:37",
-  "update_timestamp": 1798689577,
+  "update_time": "2027-01-01 04:15:43",
+  "update_timestamp": 1798776943,
   "user_profile": {
     "graduation_year": "2026",
     "major": "数据科学与大数据技术",
@@ -11,35 +11,42 @@
       "统计学"
     ]
   },
-  "policy_wind": [],
+  "policy_wind": [
+    {
+      "source": "国务院",
+      "title": "制定这一行动计划基于哪些考量？明确了哪些主要任务和具体要求？工业和信息化部中小企业局有关负责人进行了解读。",
+      "industry": "制造",
+      "direction": "up"
+    }
+  ],
   "trends": [
     {
-      "industry": "数字经济",
+      "industry": "制造",
       "change_pct": 22.6,
       "trend_score": 47,
       "direction": "stable",
       "policy_count": 1,
-      "top_policy": "图表：我国5G基站数已超530万个",
+      "top_policy": "制定这一行动计划基于哪些考量？明确了哪些主要任务和具体要求？工业和信息化部中小企业局有关负责人进行了解读。",
       "top_source": "国务院"
     }
   ],
   "employment": [
     {
-      "industry": "数字经济",
-      "match_score": 89,
+      "industry": "制造",
+      "match_score": 54,
       "trend_signal": "+22.6%",
-      "policy_driver": "图表：我国5G基站数已超530万个",
-      "entry_barrier": "零基础可入门"
+      "policy_driver": "制定这一行动计划基于哪些考量？明确了哪些主要任务和具体要求？工业和信息化部中小企业局有关负责人进行了解读。",
+      "entry_barrier": "需要一定基础"
     }
   ],
   "funds": [
     {
       "code": "006479",
       "name": "广发纳指100ETF联接人民币(QDII)C",
-      "net_value": 7.4249,
-      "est_value": 7.4249,
-      "est_change_pct": -0.63,
-      "update_time": "2026-12-28",
+      "net_value": 7.3702,
+      "est_value": 7.3702,
+      "est_change_pct": -0.74,
+      "update_time": "2026-12-29",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -49,10 +56,10 @@
     {
       "code": "270042",
       "name": "广发纳指100ETF联接人民币(QDII)A",
-      "net_value": 7.5619,
-      "est_value": 7.5619,
-      "est_change_pct": -0.63,
-      "update_time": "2026-12-28",
+      "net_value": 7.5062,
+      "est_value": 7.5062,
+      "est_change_pct": -0.74,
+      "update_time": "2026-12-29",
       "source": "pingzhongdata",
       "prediction": "震荡",
       "recommendation": "持有观望",
@@ -62,13 +69,13 @@
     {
       "code": "016582",
       "name": "嘉实上海金ETF发起联接C",
-      "net_value": 1.5577,
-      "est_value": 1.5577,
-      "est_change_pct": -1.42,
-      "update_time": "2026-12-29",
+      "net_value": 1.5612,
+      "est_value": 1.5612,
+      "est_change_pct": 0.22,
+      "update_time": "2026-12-30",
       "source": "pingzhongdata",
-      "prediction": "看跌",
-      "recommendation": "考虑减仓",
+      "prediction": "震荡",
+      "recommendation": "持有观望",
       "policy_tag": "无政策影响",
       "policy_score": 0
     }
@@ -78,13 +85,23 @@
     "flu_level": "高",
     "flu_message": "当前流感风险等级: 高，进入高发期，注意防护",
     "seasonal_fruits": [
-      "橘子",
       "柚子",
-      "橙子"
+      "橙子",
+      "甘蔗"
     ],
-    "month": 12
+    "month": 1
   },
   "policies_raw": [
+    {
+      "source": "国务院",
+      "title": "国务院关于修改和废止部分行政法规的决定",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7090197.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "国务院办公厅关于开展第三次全国污染源普查的通知",
+      "url": "https://www.gov.cn/zhengce/content/202612/content_7090195.htm"
+    },
     {
       "source": "国务院",
       "title": "中华人民共和国反间谍法实施条例",
@@ -117,13 +134,23 @@
     },
     {
       "source": "国务院",
-      "title": "国务院关于河北等9省区市国家级自然保护区和国家级风景名胜区整合优化方案的批复",
-      "url": "https://www.gov.cn/zhengce/content/202612/content_7089568.htm"
+      "title": "从3份报告看医疗卫生投入的惠民成效",
+      "url": "./202612/content_7090148.htm"
     },
     {
       "source": "国务院",
-      "title": "国务院关于《国家重要江河（太湖）流域防洪规划》的批复",
-      "url": "https://www.gov.cn/zhengce/content/202612/content_7089018.htm"
+      "title": "围绕医疗卫生发展，这3份沉甸甸的报告翻的是“同一本账”，算的是万千患者看病就医的获得感。",
+      "url": "./202612/content_7090148.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "促大中小企业协同融通发展 三年行动计划划重点",
+      "url": "./202612/content_7090090.htm"
+    },
+    {
+      "source": "国务院",
+      "title": "制定这一行动计划基于哪些考量？明确了哪些主要任务和具体要求？工业和信息化部中小企业局有关负责人进行了解读。",
+      "url": "./202612/content_7090090.htm"
     },
     {
       "source": "国务院",
@@ -139,26 +166,6 @@
       "source": "国务院",
       "title": "国务院国资委有关负责同志就健全中央企业常态化稳市机制答记者问",
       "url": "./202612/content_7089964.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "近年来国务院国资委和中央企业在稳市方面开展了哪些工作？下一步将如何指导中央企业开展常态化稳市工作？国务院国资委有关负责同志29日接受新华社记者采访。",
-      "url": "./202612/content_7089964.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "“土十条”实施十年，净土保卫战成效怎样、如何加力",
-      "url": "./202612/content_7089887.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "十年来，各地持续打好净土保卫战，全国土壤环境质量总体稳定，走出了一条具有鲜明中国特色的土壤污染防治之路。",
-      "url": "./202612/content_7089887.htm"
-    },
-    {
-      "source": "国务院",
-      "title": "中国科协有关负责人就《全民科学素质行动规划纲要实施方案》答记者问",
-      "url": "./202612/content_7089843.htm"
     }
   ]
 }
